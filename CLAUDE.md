@@ -20,6 +20,7 @@ latihan/         soal latihan, disimpan TANPA output
 kunci-jawaban/   pembahasan latihan, disimpan DENGAN output
 data/            dataset bersih + data/raw/ untuk data mentah
 data/README.md   catatan sumber, tanggal ambil, dan perubahan tiap dataset
+gambar/          gambar pratinjau untuk README.md
 ```
 
 ## Roadmap materi
