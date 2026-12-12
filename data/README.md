@@ -71,6 +71,47 @@ Persentase penduduk miskin 2024 di perkotaan, perdesaan, dan keduanya (kolom `Ju
 
 Nama provinsi sengaja dibiarkan seperti aslinya (huruf besar, ada yang disingkat seperti `KEP. RIAU`) untuk latihan `merge` di notebook `04`. Tanda `-` pada kolom perdesaan DKI Jakarta berarti nilainya tidak ada.
 
+## inflasi_bulanan_2009_2026.csv
+
+Inflasi bulanan (*month-to-month*) nasional, Januari 2009 sampai November 2026 (215 bulan).
+
+- **Sumber:** Badan Pusat Statistik (BPS), tabel *Inflasi Umum, Inti, Harga Diatur Pemerintah, dan Bergejolak Nasional (M-to-M dan Y-to-D), 2009-2026*
+- **Tautan:** https://www.bps.go.id/id/statistics-table/1/OTA4IzE=/inflasi-umum--inti--harga-yang-diatur-pemerintah--dan-barang-bergejolak-inflasi-indonesia--2009-2023
+- **Diambil:** 13 Desember 2026 (tabel terakhir diperbarui BPS 1 Desember 2026)
+
+**Perubahan dari data asli:**
+- Tahun dan bulan digabung menjadi kolom `tanggal` (tanggal 1 di setiap bulan), diurutkan dari yang terlama
+- Baris inflasi tahunan dihapus, hanya angka bulanan yang disimpan
+- Nilai `~ 0` (harga diatur pemerintah, September 2026) ditulis sebagai `0.00`
+- **Baris Maret 2022 dikoreksi.** Lihat penjelasan di bawah
+
+**Koreksi Maret 2022**
+
+Di tabel BPS, keempat angka Maret 2022 sama persis dengan Maret 2021, dan tidak cocok dengan inflasi tahunan 2022 di tabel yang sama (5,51%).
+
+| Kolom | Di tabel BPS | Setelah dikoreksi |
+|---|---|---|
+| `umum` | 0,08 | 0,66 |
+| `inti` | -0,03 | 0,30 |
+| `diatur_pemerintah` | 0,02 | 0,73 |
+| `bergejolak` | 0,56 | 1,99 |
+
+Sumber angka koreksi:
+- Keempat kolom: siaran pers Bank Indonesia 1 April 2022, yang mengutip BPS. https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_249422.aspx
+- Kolom `umum` juga cocok dengan tabel BPS *Inflasi Bulanan (M-to-M)* tahun 2022. https://www.bps.go.id/id/statistics-table/2/MSMy/inflasi-bulanan-m-to-m-.html
+
+| Kolom | Arti | Satuan |
+|---|---|---|
+| `tanggal` | Bulan pengamatan | tanggal |
+| `umum` | Inflasi semua barang dan jasa | % dibanding bulan sebelumnya |
+| `inti` | Inflasi barang dan jasa yang harganya cenderung stabil | % dibanding bulan sebelumnya |
+| `diatur_pemerintah` | Inflasi barang dan jasa yang harganya diatur pemerintah, misalnya BBM dan tarif listrik | % dibanding bulan sebelumnya |
+| `bergejolak` | Inflasi barang yang harganya mudah naik turun, terutama bahan pangan | % dibanding bulan sebelumnya |
+
+## raw/inflasi_bulanan_2009_2026_bps_mentah.csv
+
+Versi mentah dari tabel di atas, sesuai tampilan BPS: pemisah titik koma, desimal koma, baris tahunan masih ada, dan **kesalahan di Maret 2022 sengaja dibiarkan**. Dipakai di notebook `07` untuk latihan memeriksa data. Jangan dipakai untuk analisis.
+
 ## Catatan pemakaian
 
 Saat memakai ulang data ini, cantumkan BPS sebagai sumber. Untuk ketentuan lengkap, lihat syarat dan ketentuan di situs BPS.
