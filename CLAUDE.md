@@ -32,7 +32,7 @@ data/README.md   catatan sumber, tanggal ambil, dan perubahan tiap dataset
 | 03 | Membersihkan data mentah (pakai `data/raw/penduduk_provinsi_2024_bps_mentah.csv`: sep `;`, desimal `,`, ribuan `.`, ada baris total "Indonesia") | Selesai (+ latihan + kunci) |
 | 04 | Filter, groupby, merge | Selesai (+ latihan + kunci) |
 | 05 | Statistik deskriptif dan EDA | Selesai (+ latihan + kunci) |
-| 06 | Visualisasi (matplotlib, seaborn) | Belum |
+| 06 | Visualisasi (matplotlib, seaborn) | Selesai (+ latihan + kunci) |
 | 07 | Data deret waktu (contoh: inflasi BPS) | Belum |
 | 08 | SQL dasar di Colab (DuckDB) | Belum |
 | 09 | Proyek akhir end-to-end | Belum |

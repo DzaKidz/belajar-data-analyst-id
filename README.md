@@ -36,7 +36,7 @@ Buka dulu notebook `00`. Di sana ada tes kecil untuk menentukan jalurmu.
 | 03 | Membersihkan data mentah | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/03_membersihkan_data_mentah.ipynb) | [Latihan](latihan/03_latihan.ipynb) | Tersedia |
 | 04 | Filter, groupby, dan merge | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/04_filter_groupby_merge.ipynb) | [Latihan](latihan/04_latihan.ipynb) | Tersedia |
 | 05 | Statistik deskriptif dan EDA | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/05_statistik_deskriptif_eda.ipynb) | [Latihan](latihan/05_latihan.ipynb) | Tersedia |
-| 06 | Visualisasi data | - | - | Segera |
+| 06 | Visualisasi data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/06_visualisasi_data.ipynb) | [Latihan](latihan/06_latihan.ipynb) | Tersedia |
 | 07 | Data deret waktu | - | - | Segera |
 | 08 | SQL dasar di Colab | - | - | Segera |
 | 09 | Proyek akhir: analisis end-to-end | - | - | Segera |
