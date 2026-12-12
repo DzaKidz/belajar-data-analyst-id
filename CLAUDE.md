@@ -20,7 +20,6 @@ latihan/         soal latihan, disimpan TANPA output
 kunci-jawaban/   pembahasan latihan, disimpan DENGAN output
 data/            dataset bersih + data/raw/ untuk data mentah
 data/README.md   catatan sumber, tanggal ambil, dan perubahan tiap dataset
-scripts/         utilitas kecil
 ```
 
 ## Roadmap materi
@@ -50,6 +49,7 @@ Saat notebook baru selesai, perbarui tabel ini dan tabel "Daftar materi" di `REA
 - Bagian akhir: "Cek pemahaman" (pakai `<details>`), tabel "Ringkasan", lalu "Selanjutnya" dengan tautan ke latihan.
 - Latihan: 4 sampai 5 soal, soal terakhir berupa tantangan. Kunci jawaban menjelaskan jebakan kecil (contoh: `>` vs `>=`).
 - Nama file: `NN_topik_singkat.ipynb`.
+- Tautan di dalam notebook memakai alamat lengkap (Colab untuk `.ipynb`, GitHub untuk file lain), bukan relatif seperti `../latihan/...`, supaya tetap jalan setelah disalin ke Drive.
 
 ## Pola memuat data
 
