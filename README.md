@@ -33,7 +33,7 @@ Buka dulu notebook `00`. Di sana ada tes kecil untuk menentukan jalurmu.
 | 00 | Kenalan dengan Google Colab | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/00_setup_colab.ipynb) | - | Tersedia |
 | 01 | Python dasar untuk data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/01_python_dasar_untuk_data.ipynb) | [Latihan](latihan/01_latihan.ipynb) | Tersedia |
 | 02 | Pandas: mengenal data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/02_pandas_mengenal_data.ipynb) | [Latihan](latihan/02_latihan.ipynb) | Tersedia |
-| 03 | Membersihkan data mentah | - | - | Segera |
+| 03 | Membersihkan data mentah | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/03_membersihkan_data_mentah.ipynb) | [Latihan](latihan/03_latihan.ipynb) | Tersedia |
 | 04 | Filter, groupby, dan merge | - | - | Segera |
 | 05 | Statistik deskriptif dan EDA | - | - | Segera |
 | 06 | Visualisasi data | - | - | Segera |
