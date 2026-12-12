@@ -36,7 +36,7 @@ gambar/          gambar pratinjau untuk README.md
 | 06 | Visualisasi (matplotlib, seaborn) | Selesai (+ latihan + kunci) |
 | 07 | Data deret waktu (inflasi BPS) | Selesai (+ latihan + kunci) |
 | 08 | SQL dasar di Colab (DuckDB) | Selesai (+ latihan + kunci) |
-| 09 | Proyek akhir end-to-end | Belum |
+| 09 | Proyek akhir end-to-end | Selesai (+ panduan proyek mandiri, sengaja tanpa kunci jawaban) |
 
 Saat notebook baru selesai, perbarui tabel ini dan tabel "Daftar materi" di `README.md`.
 

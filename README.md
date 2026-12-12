@@ -47,7 +47,7 @@ Buka dulu notebook `00`. Di sana ada tes kecil untuk menentukan jalurmu.
 | 06 | Visualisasi data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/06_visualisasi_data.ipynb) | [Latihan](latihan/06_latihan.ipynb) | Tersedia |
 | 07 | Data deret waktu | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/07_data_deret_waktu.ipynb) | [Latihan](latihan/07_latihan.ipynb) | Tersedia |
 | 08 | SQL dasar di Colab | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/08_sql_dasar_duckdb.ipynb) | [Latihan](latihan/08_latihan.ipynb) | Tersedia |
-| 09 | Proyek akhir: analisis end-to-end | - | - | Segera |
+| 09 | Proyek akhir: analisis end-to-end | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/09_proyek_akhir.ipynb) | [Panduan proyek mandiri](latihan/09_proyek_mandiri.ipynb) | Tersedia |
 
 ## Cara pakai
 
