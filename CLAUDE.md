@@ -10,6 +10,8 @@ Target pembaca ada dua jalur:
 - **Jalur A:** belum bisa Python sama sekali. Mulai dari notebook `01`.
 - **Jalur B:** sudah paham variabel, list, dict, perulangan, dan if. Mulai dari notebook `02`.
 
+**Bahasa:** Materi tetap berbahasa Indonesia. Orang luar cukup dilayani lewat bagian About (English) di README. Terjemahan penuh hanya dipertimbangkan kalau ada banyak permintaan lewat issue.
+
 ## Struktur
 
 ```

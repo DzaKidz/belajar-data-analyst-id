@@ -2,6 +2,10 @@
 
 Kumpulan notebook gratis untuk belajar analisis data dengan Python, dari nol sampai bisa menganalisis data sendiri. Semua materi berbahasa Indonesia, memakai **data asli Indonesia**, dan bisa langsung dijalankan di Google Colab tanpa install apa pun.
 
+## About (English)
+
+This is a free collection of notebooks for learning data analysis with Python. The lessons are written in Indonesian and use official Indonesian data from BPS (Statistics Indonesia), but anyone is welcome to follow along with the code. The [`data/`](data/) folder has clean Indonesian datasets you can use, with the source of each one listed in [`data/README.md`](data/README.md).
+
 [![Lisensi Kode: MIT](https://img.shields.io/badge/kode-MIT-blue.svg)](LICENSE)
 [![Lisensi Materi: CC BY-SA 4.0](https://img.shields.io/badge/materi-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE-MATERI.md)
 [![Jalan di Colab](https://img.shields.io/badge/jalan%20di-Google%20Colab-orange.svg)](https://colab.research.google.com/)
