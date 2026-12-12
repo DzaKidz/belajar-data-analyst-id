@@ -12,18 +12,18 @@ This is a free collection of notebooks for learning data analysis with Python. T
 
 ## Contoh yang akan kamu buat
 
-| Kemiskinan per provinsi | Penduduk dan kepadatan |
-|---|---|
-| ![Grafik batang 10 provinsi dengan persentase penduduk miskin tertinggi, Maret 2024. Tujuh di antaranya ada di Maluku dan Papua.](gambar/kemiskinan_teratas.png) | ![Scatter plot jumlah penduduk dan kepadatan 38 provinsi dalam skala log. DKI Jakarta jauh di atas pola umum.](gambar/penduduk_vs_kepadatan.png) |
+<img src="gambar/kemiskinan_teratas.png" alt="Grafik batang 10 provinsi dengan persentase penduduk miskin tertinggi, Maret 2024. Tujuh di antaranya ada di Maluku dan Papua." width="600">
+
+<img src="gambar/penduduk_vs_kepadatan.png" alt="Scatter plot jumlah penduduk dan kepadatan 38 provinsi dalam skala log. DKI Jakarta jauh di atas pola umum." width="600">
 
 Cara membuat grafik seperti ini, dari memilih jenisnya sampai merapikannya, ada di [notebook `06`](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/06_visualisasi_data.ipynb).
 
 ## Kenapa repo ini?
 
 - **Gratis dan terbuka.** Tidak perlu daftar atau bayar apa pun.
-- **Data Indonesia, bukan Titanic.** Kita belajar dari data BPS dan portal data resmi pemerintah.
+- **Data Indonesia, bukan Titanic.** Semua datanya data resmi dari Badan Pusat Statistik (BPS), lengkap dengan sumbernya.
 - **Satu klik langsung jalan.** Setiap notebook punya tombol *Open in Colab*.
-- **Belajar sambil praktik.** Tiap materi dilengkapi latihan dan kunci jawaban.
+- **Belajar sambil praktik.** Notebook `01` sampai `08` punya latihan dan kunci jawaban, lalu ditutup dengan panduan membuat proyekmu sendiri.
 
 ## Mulai dari mana?
 
