@@ -1,0 +1,79 @@
+# Belajar Data Analyst (Bahasa Indonesia)
+
+Kumpulan notebook gratis untuk belajar analisis data dengan Python, dari nol sampai bisa menganalisis data sendiri. Semua materi berbahasa Indonesia, memakai **data asli Indonesia**, dan bisa langsung dijalankan di Google Colab tanpa install apa pun.
+
+[![Lisensi Kode: MIT](https://img.shields.io/badge/kode-MIT-blue.svg)](LICENSE)
+[![Lisensi Materi: CC BY-SA 4.0](https://img.shields.io/badge/materi-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE-MATERI.md)
+[![Jalan di Colab](https://img.shields.io/badge/jalan%20di-Google%20Colab-orange.svg)](https://colab.research.google.com/)
+
+## Kenapa repo ini?
+
+- **Gratis dan terbuka.** Tidak perlu daftar atau bayar apa pun.
+- **Data Indonesia, bukan Titanic.** Kita belajar dari data BPS dan portal data resmi pemerintah.
+- **Satu klik langsung jalan.** Setiap notebook punya tombol *Open in Colab*.
+- **Belajar sambil praktik.** Tiap materi dilengkapi latihan dan kunci jawaban.
+
+## Mulai dari mana?
+
+Buka dulu notebook `00`. Di sana ada tes kecil untuk menentukan jalurmu.
+
+| Jalur | Untuk siapa | Mulai dari |
+|---|---|---|
+| **A** | Belum pernah belajar Python | Notebook `01` |
+| **B** | Sudah paham variabel, list, dict, perulangan, dan if | Notebook `02` |
+
+## Daftar materi
+
+| No | Topik | Notebook | Latihan | Status |
+|---|---|---|---|---|
+| 00 | Kenalan dengan Google Colab | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/belajar-data-analyst-id/blob/main/notebooks/00_setup_colab.ipynb) | - | Tersedia |
+| 01 | Python dasar untuk data | - | - | Segera |
+| 02 | Pandas: mengenal data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/belajar-data-analyst-id/blob/main/notebooks/02_pandas_mengenal_data.ipynb) | [Latihan](latihan/02_latihan.ipynb) | Tersedia |
+| 03 | Membersihkan data mentah | - | - | Segera |
+| 04 | Filter, groupby, dan merge | - | - | Segera |
+| 05 | Statistik deskriptif dan EDA | - | - | Segera |
+| 06 | Visualisasi data | - | - | Segera |
+| 07 | Data deret waktu | - | - | Segera |
+| 08 | SQL dasar di Colab | - | - | Segera |
+| 09 | Proyek akhir: analisis end-to-end | - | - | Segera |
+
+## Cara pakai
+
+**Di Google Colab (disarankan)**
+1. Klik tombol *Open in Colab* di tabel di atas
+2. Pilih **File > Simpan salinan di Drive**
+3. Jalankan sel satu per satu dengan **Shift + Enter**
+
+**Di komputer sendiri**
+```bash
+git clone https://github.com/USERNAME/belajar-data-analyst-id.git
+cd belajar-data-analyst-id
+pip install -r requirements.txt
+jupyter notebook
+```
+
+## Struktur repo
+
+```
+belajar-data-analyst-id/
+├── notebooks/       # materi utama
+├── latihan/         # soal latihan per materi
+├── kunci-jawaban/   # pembahasan latihan
+└── data/            # dataset beserta sumbernya
+```
+
+## Dataset
+
+Semua dataset beserta sumber aslinya tercatat di [`data/README.md`](data/README.md).
+
+## Ikut berkontribusi
+
+Nemu typo, penjelasan yang membingungkan, atau punya ide materi? Buka *issue* atau kirim *pull request*. Panduannya ada di [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Kalau repo ini membantu, kasih bintang supaya lebih banyak orang menemukannya.
+
+## Lisensi
+
+- Kode: [MIT](LICENSE)
+- Materi tulisan: [CC BY-SA 4.0](LICENSE-MATERI.md)
+- Data: mengikuti ketentuan masing-masing sumber, lihat [`data/README.md`](data/README.md)
