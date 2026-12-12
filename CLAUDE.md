@@ -28,7 +28,7 @@ scripts/         utilitas kecil
 | No | Topik | Status |
 |---|---|---|
 | 00 | Kenalan dengan Google Colab | Selesai |
-| 01 | Python dasar untuk data (Jalur A) | Belum |
+| 01 | Python dasar untuk data (Jalur A) | Selesai (+ latihan + kunci) |
 | 02 | Pandas: mengenal data | Selesai (+ latihan + kunci) |
 | 03 | Membersihkan data mentah (pakai `data/raw/penduduk_provinsi_2024_bps_mentah.csv`: sep `;`, desimal `,`, ribuan `.`, ada baris total "Indonesia") | Belum |
 | 04 | Filter, groupby, merge | Belum |
