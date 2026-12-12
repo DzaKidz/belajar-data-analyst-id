@@ -26,9 +26,9 @@ Buka dulu notebook `00`. Di sana ada tes kecil untuk menentukan jalurmu.
 
 | No | Topik | Notebook | Latihan | Status |
 |---|---|---|---|---|
-| 00 | Kenalan dengan Google Colab | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/belajar-data-analyst-id/blob/main/notebooks/00_setup_colab.ipynb) | - | Tersedia |
+| 00 | Kenalan dengan Google Colab | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/00_setup_colab.ipynb) | - | Tersedia |
 | 01 | Python dasar untuk data | - | - | Segera |
-| 02 | Pandas: mengenal data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/belajar-data-analyst-id/blob/main/notebooks/02_pandas_mengenal_data.ipynb) | [Latihan](latihan/02_latihan.ipynb) | Tersedia |
+| 02 | Pandas: mengenal data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DzaKidz/belajar-data-analyst-id/blob/main/notebooks/02_pandas_mengenal_data.ipynb) | [Latihan](latihan/02_latihan.ipynb) | Tersedia |
 | 03 | Membersihkan data mentah | - | - | Segera |
 | 04 | Filter, groupby, dan merge | - | - | Segera |
 | 05 | Statistik deskriptif dan EDA | - | - | Segera |
@@ -46,7 +46,7 @@ Buka dulu notebook `00`. Di sana ada tes kecil untuk menentukan jalurmu.
 
 **Di komputer sendiri**
 ```bash
-git clone https://github.com/USERNAME/belajar-data-analyst-id.git
+git clone https://github.com/DzaKidz/belajar-data-analyst-id.git
 cd belajar-data-analyst-id
 pip install -r requirements.txt
 jupyter notebook
